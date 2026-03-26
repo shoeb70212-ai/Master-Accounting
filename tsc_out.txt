@@ -1,0 +1,5 @@
+﻿src/components/Contact.tsx(97,23): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/components/Contact.tsx(98,23): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/components/Contact.tsx(100,23): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/components/Navbar.tsx(25,1): error TS1232: An import declaration can only be used at the top level of a namespace or module.
+src/components/Navbar.tsx(25,33): error TS2307: Cannot find module '../utils/scroll' or its corresponding type declarations.
