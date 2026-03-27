@@ -3,6 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+import { Analytics } from '@vercel/analytics/react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { TrustBadges } from './components/TrustBadges';
@@ -41,6 +42,7 @@ export default function App() {
       <MobileCTA />
       <BackToTop />
       <Footer />
+      <Analytics />
     </div>
   );
 }
